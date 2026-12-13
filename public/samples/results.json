@@ -1,0 +1,377 @@
+{
+  "sample1": {
+    "document_type": "請求書",
+    "fields": {
+      "issuer_name": {
+        "value": "サンプル印刷（架空）",
+        "box_2d": [
+          110,
+          83,
+          143,
+          401
+        ],
+        "unclear": false
+      },
+      "registration_number": {
+        "value": "T0000000000001",
+        "box_2d": [
+          153,
+          194,
+          177,
+          396
+        ],
+        "unclear": false
+      },
+      "invoice_number": {
+        "value": "SP-2026-001",
+        "box_2d": [
+          116,
+          781,
+          140,
+          942
+        ],
+        "unclear": false
+      },
+      "issue_date": {
+        "value": "2026-12-01",
+        "box_2d": [
+          148,
+          737,
+          173,
+          909
+        ],
+        "unclear": false
+      },
+      "due_date": {
+        "value": "2026-12-31",
+        "box_2d": [
+          180,
+          759,
+          205,
+          945
+        ],
+        "unclear": false
+      },
+      "subtotal": {
+        "value": 20000,
+        "box_2d": [
+          378,
+          757,
+          403,
+          880
+        ],
+        "unclear": false
+      },
+      "tax_10": {
+        "value": 2000,
+        "box_2d": [
+          570,
+          763,
+          596,
+          873
+        ],
+        "unclear": false
+      },
+      "tax_8": {
+        "value": 0,
+        "box_2d": null,
+        "unclear": false
+      },
+      "total": {
+        "value": 22000,
+        "box_2d": [
+          629,
+          732,
+          659,
+          874
+        ],
+        "unclear": false
+      },
+      "bank_info": {
+        "value": "サンプル銀行 架空支店",
+        "box_2d": [
+          732,
+          194,
+          756,
+          438
+        ],
+        "unclear": false
+      }
+    },
+    "line_items": [
+      {
+        "description": "印刷物制作",
+        "quantity": 1,
+        "unit_price": 20000,
+        "amount": 20000,
+        "tax_rate": 10,
+        "box_2d": [
+          378,
+          105,
+          403,
+          235
+        ]
+      }
+    ],
+    "account_suggestion": {
+      "category": "外注費",
+      "reason": "印刷物の制作を外部に依頼した費用のため。"
+    }
+  },
+  "sample2": {
+    "document_type": "請求書",
+    "fields": {
+      "issuer_name": {
+        "value": "サンプル商店（架空）",
+        "box_2d": [
+          110,
+          83,
+          143,
+          401
+        ],
+        "unclear": false
+      },
+      "registration_number": {
+        "value": "T0000000000002",
+        "box_2d": [
+          153,
+          194,
+          177,
+          396
+        ],
+        "unclear": false
+      },
+      "invoice_number": {
+        "value": "SS-2026-008",
+        "box_2d": [
+          116,
+          781,
+          140,
+          942
+        ],
+        "unclear": false
+      },
+      "issue_date": {
+        "value": "2026-12-02",
+        "box_2d": [
+          148,
+          737,
+          173,
+          909
+        ],
+        "unclear": false
+      },
+      "due_date": {
+        "value": "2026-12-30",
+        "box_2d": [
+          180,
+          759,
+          205,
+          945
+        ],
+        "unclear": false
+      },
+      "subtotal": {
+        "value": 6000,
+        "box_2d": [
+          623,
+          763,
+          649,
+          873
+        ],
+        "unclear": false
+      },
+      "tax_10": {
+        "value": 500,
+        "box_2d": [
+          665,
+          763,
+          691,
+          843
+        ],
+        "unclear": false
+      },
+      "tax_8": {
+        "value": 80,
+        "box_2d": [
+          695,
+          763,
+          721,
+          829
+        ],
+        "unclear": false
+      },
+      "total": {
+        "value": 6580,
+        "box_2d": [
+          754,
+          732,
+          783,
+          857
+        ],
+        "unclear": false
+      },
+      "bank_info": {
+        "value": "サンプル銀行 架空支店",
+        "box_2d": [
+          815,
+          194,
+          839,
+          438
+        ],
+        "unclear": false
+      }
+    },
+    "line_items": [
+      {
+        "description": "焼き菓子詰合せ（軽減税率対象）",
+        "quantity": 1,
+        "unit_price": 1000,
+        "amount": 1000,
+        "tax_rate": 8,
+        "box_2d": [
+          378,
+          105,
+          403,
+          470
+        ]
+      },
+      {
+        "description": "事務用品",
+        "quantity": 1,
+        "unit_price": 5000,
+        "amount": 5000,
+        "tax_rate": 10,
+        "box_2d": [
+          499,
+          105,
+          525,
+          211
+        ]
+      }
+    ],
+    "account_suggestion": {
+      "category": "消耗品費",
+      "reason": "事務用品の購入を含むため。"
+    }
+  },
+  "sample3": {
+    "document_type": "請求書",
+    "fields": {
+      "issuer_name": {
+        "value": "サンプル設計室（架空）",
+        "box_2d": [
+          110,
+          83,
+          143,
+          432
+        ],
+        "unclear": false
+      },
+      "registration_number": {
+        "value": "T000000000001",
+        "box_2d": [
+          153,
+          194,
+          177,
+          382
+        ],
+        "unclear": false
+      },
+      "invoice_number": {
+        "value": "SK-2026-013",
+        "box_2d": [
+          116,
+          781,
+          140,
+          942
+        ],
+        "unclear": false
+      },
+      "issue_date": {
+        "value": "2026-12-05",
+        "box_2d": [
+          148,
+          737,
+          173,
+          909
+        ],
+        "unclear": false
+      },
+      "due_date": {
+        "value": "2026-12-01",
+        "box_2d": [
+          180,
+          759,
+          205,
+          931
+        ],
+        "unclear": false
+      },
+      "subtotal": {
+        "value": 10000,
+        "box_2d": [
+          378,
+          757,
+          403,
+          880
+        ],
+        "unclear": false
+      },
+      "tax_10": {
+        "value": 1000,
+        "box_2d": [
+          570,
+          763,
+          596,
+          873
+        ],
+        "unclear": false
+      },
+      "tax_8": {
+        "value": 0,
+        "box_2d": null,
+        "unclear": false
+      },
+      "total": {
+        "value": 12000,
+        "box_2d": [
+          629,
+          732,
+          659,
+          874
+        ],
+        "unclear": false
+      },
+      "bank_info": {
+        "value": "サンプル銀行 架空支店",
+        "box_2d": [
+          732,
+          194,
+          756,
+          438
+        ],
+        "unclear": false
+      }
+    },
+    "line_items": [
+      {
+        "description": "設計資料作成",
+        "quantity": 1,
+        "unit_price": 10000,
+        "amount": 10000,
+        "tax_rate": 10,
+        "box_2d": [
+          378,
+          105,
+          403,
+          258
+        ]
+      }
+    ],
+    "account_suggestion": {
+      "category": "外注費",
+      "reason": "設計資料の作成を外部に依頼した費用のため。"
+    }
+  }
+}
